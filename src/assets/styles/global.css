@@ -1,0 +1,25 @@
+/* Tailwind v4 core */
+@import "tailwindcss";
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap');
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* Base */
+* { box-sizing: border-box; }
+:root { --radius: 14px; }
+
+body {
+  font-family: 'Libre Franklin', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background: #F5DABA;    /* brand.cream */
+  color: #1C1C1F;         /* brand.ink */
+}
+
+/* Markdown helpers */
+.prose p { margin: 0.75rem 0; }
