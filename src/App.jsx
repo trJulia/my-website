@@ -12,9 +12,10 @@ export default function App() {
     <div className="min-h-screen flex flex-col bg-brand-cream">
       {/* === FOREST HEADER === */}
       <header className="bg-brand-forest text-brand-cream py-8 border-b-4 border-brand-cream shadow-md">
-        <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-center">
-          Julia Tretyakov
+        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-center">
+            Julia Tretyakov
         </h1>
+
       </header>
 
       {/* === NAVIGATION BAR (Emerald) === */}
@@ -23,7 +24,7 @@ export default function App() {
       </nav>
 
       {/* === MAIN CONTENT === */}
-      <main className="flex-grow max-w-6xl mx-auto px-6 py-10 text-brand-ink">
+      <main className="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-10 text-brand-ink">
         <Routes>
           <Route path="/" element={<About />} />
           <Route path="/being-engaged" element={<BeingEngaged />} />

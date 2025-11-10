@@ -9,7 +9,7 @@ export default function Navbar() {
     }`;
 
   return (
-    <div className="flex justify-center space-x-6 text-brand-gold">
+    <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-brand-gold">
       <NavLink to="/" className={link} end>
         About Me
       </NavLink>
