@@ -9,24 +9,22 @@ export default function Navbar() {
     }`;
 
   return (
-    <nav className="bg-brand-emerald shadow-md">
-      <div className="flex justify-center space-x-6">
-        <NavLink to="/" className={link} end>
-          About Me
-        </NavLink>
-        <NavLink to="/being-engaged" className={link}>
-          Being Engaged
-        </NavLink>
-        <NavLink to="/art" className={link}>
-          Art
-        </NavLink>
-        <NavLink to="/writing" className={link}>
-          Writing
-        </NavLink>
-        <NavLink to="/contact" className={link}>
-          Contact
-        </NavLink>
-      </div>
-    </nav>
+    <div className="flex justify-center space-x-6 text-brand-gold">
+      <NavLink to="/" className={link} end>
+        About Me
+      </NavLink>
+      <NavLink to="/being-engaged" className={link}>
+        Being Engaged
+      </NavLink>
+      <NavLink to="/art" className={link}>
+        Art
+      </NavLink>
+      <NavLink to="/writing" className={link}>
+        Writing
+      </NavLink>
+      <NavLink to="/contact" className={link}>
+        Contact
+      </NavLink>
+    </div>
   );
 }
